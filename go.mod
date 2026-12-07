@@ -2,7 +2,7 @@ module github.com/luno/weld
 
 go 1.27.0
 
-toolchain go1.27.1
+toolchain go1.27.4
 
 require (
 	github.com/luno/jettison v0.0.0-20260925124914-53a33bc7b509
